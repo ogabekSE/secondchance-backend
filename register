@@ -1,0 +1,14 @@
+curl -X POST http://localhost:5000/api/secondchance/auth/register ^
+  -H "Content-Type: application/json" ^
+  -d "{\"name\":\"Jane Doe\",\"email\":\"jane@example.com\",\"password\":\"Password123!\"}"
+
+Output:
+{
+  "message": "User registered successfully.",
+  "user": {
+    "_id": "665f22222222222222222222",
+    "name": "Jane Doe",
+    "email": "jane@example.com"
+  },
+  "token": "eyJhbGciOiJIUzI1NiIs..."
+}

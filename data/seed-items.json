@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Desk Lamp",
+    "description": "Bright adjustable desk lamp",
+    "category": "home",
+    "condition": "used",
+    "price": 12,
+    "location": "Campus",
+    "contact": "lamp@example.com"
+  },
+  {
+    "title": "Textbooks Set",
+    "description": "Introductory computer science textbooks",
+    "category": "books",
+    "condition": "used",
+    "price": 35,
+    "location": "Library",
+    "contact": "books@example.com"
+  },
+  {
+    "title": "Office Chair",
+    "description": "Comfortable ergonomic chair",
+    "category": "furniture",
+    "condition": "used",
+    "price": 40,
+    "location": "Downtown",
+    "contact": "chair@example.com"
+  },
+  {
+    "title": "Coffee Table",
+    "description": "Small wooden coffee table",
+    "category": "furniture",
+    "condition": "used",
+    "price": 28,
+    "location": "North Side",
+    "contact": "table@example.com"
+  },
+  {
+    "title": "Running Shoes",
+    "description": "Lightweight sneakers size 10",
+    "category": "fashion",
+    "condition": "like new",
+    "price": 22,
+    "location": "Campus",
+    "contact": "shoes@example.com"
+  },
+  {
+    "title": "Kitchen Mixer",
+    "description": "Handheld mixer with two attachments",
+    "category": "home",
+    "condition": "used",
+    "price": 18,
+    "location": "Market",
+    "contact": "mixer@example.com"
+  },
+  {
+    "title": "Gaming Keyboard",
+    "description": "Mechanical keyboard with RGB lighting",
+    "category": "electronics",
+    "condition": "used",
+    "price": 45,
+    "location": "West End",
+    "contact": "keyboard@example.com"
+  },
+  {
+    "title": "Study Desk",
+    "description": "Compact desk for a small room",
+    "category": "furniture",
+    "condition": "used",
+    "price": 55,
+    "location": "South Side",
+    "contact": "desk@example.com"
+  },
+  {
+    "title": "Backpack",
+    "description": "Durable backpack with laptop sleeve",
+    "category": "fashion",
+    "condition": "new",
+    "price": 30,
+    "location": "Campus",
+    "contact": "bag@example.com"
+  },
+  {
+    "title": "Headphones",
+    "description": "Noise-cancelling over-ear headphones",
+    "category": "electronics",
+    "condition": "used",
+    "price": 60,
+    "location": "Online",
+    "contact": "audio@example.com"
+  },
+  {
+    "title": "Bicycle Helmet",
+    "description": "Safety helmet in excellent condition",
+    "category": "sports",
+    "condition": "like new",
+    "price": 15,
+    "location": "Bike Shop",
+    "contact": "helmet@example.com"
+  },
+  {
+    "title": "Blender",
+    "description": "Countertop blender for smoothies",
+    "category": "home",
+    "condition": "used",
+    "price": 24,
+    "location": "Kitchen",
+    "contact": "blender@example.com"
+  },
+  {
+    "title": "Novel Collection",
+    "description": "Popular fiction books bundle",
+    "category": "books",
+    "condition": "used",
+    "price": 20,
+    "location": "Library",
+    "contact": "novel@example.com"
+  },
+  {
+    "title": "Phone Charger",
+    "description": "USB-C fast charger and cable",
+    "category": "electronics",
+    "condition": "new",
+    "price": 10,
+    "location": "Store",
+    "contact": "charger@example.com"
+  },
+  {
+    "title": "Winter Coat",
+    "description": "Warm coat for cold weather",
+    "category": "fashion",
+    "condition": "used",
+    "price": 38,
+    "location": "North End",
+    "contact": "coat@example.com"
+  },
+  {
+    "title": "Yoga Mat",
+    "description": "Non-slip exercise mat",
+    "category": "sports",
+    "condition": "used",
+    "price": 12,
+    "location": "Gym",
+    "contact": "mat@example.com"
+  }
+]

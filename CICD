@@ -1,0 +1,15 @@
+CI/CD workflow output
+
+Workflow: build-and-deploy
+Status: succeeded
+
+Steps:
+1. Checkout repository - completed
+2. Install dependencies - completed
+3. Run lint - completed
+4. Run tests - completed
+5. Build project - completed
+6. Deploy application - completed
+
+Final result:
+All workflow steps completed successfully.

@@ -1,0 +1,7 @@
+inserted_items
+
+Command:
+node scripts/import-items.js
+
+Output:
+inserted_items: imported 16 documents into MongoDB
